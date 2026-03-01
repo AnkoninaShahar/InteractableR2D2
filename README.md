@@ -24,7 +24,8 @@ Physics Sandbox is an interactive 2D simulation environment built in C++ using S
 
 ---
 ## Installation
-Download the folder and run InteractableR2D2.exe
+1) Download the folder
+2) Run R2D2 Interactable >> InteractableR2D2.exe
 
 ---
 ## Usage
