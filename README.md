@@ -40,6 +40,7 @@ Explore the code to understand physics logic, collision handling, and GUI render
   - Drag objects to the trash can in the top right corner to delete objects
   - Press space to create an explosion around the curser
 
+## Preview
 <img width="770" height="512" alt="image" src="https://github.com/user-attachments/assets/c6020107-44f6-4d33-bad5-a718d6882e39" />
 
 <img width="768" height="508" alt="image" src="https://github.com/user-attachments/assets/1436cf6a-5ed0-4f11-bf88-dccd071ad153" />
